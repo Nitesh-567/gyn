@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GyanHub — your destination for syllabus, solved questions, previous-year papers, formula sheets and student opportunities.">
+  <meta name="keywords" content="GyanHub, learning, syllabus, PYQs, solved questions, formula sheets">
+  <meta name="author" content="Nitesh Das">
+  <meta name="theme-color" content="#090d1b">
+  <meta name="google-site-verification" content="zpzVAY-j1dvFZMNnjjpcuFv2YxnHAQr1d-NIRfQU8_U">
+  <title>GyanHub — Learn. Prepare. Achieve.</title>
+  <link rel="icon" href="logo2.jpg" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <div class="page-container">
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="brand">
+  <a href="#" onclick="showSection('home'); return false;" aria-label="Go to Home">
+    <img src="l.png" alt="GyanHub Logo" class="logo-img" />
+    <span class="logo-text">GYANHUB</span>
+  </a>
+</div>
+
+
+      <!-- Toggle Button -->
+      <button
+        class="toggle-btn"
+        id="toggleBtn"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="menu"
+        onclick="toggleMenu()"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Menu -->
+      <ul class="menu" id="menu">
+        <li class="menu-logo"><img src="log.jpg" alt="Menu Logo" class="logo-img" /></li>
+        <li><a href="#" onclick="showSection('home'); return false;">Home</a></li>
+        <li><a href="#" onclick="showSection('about'); return false;">About</a></li>
+        <li class="dropdown">
+          <a href="#" onclick="toggleDropdown(event)">Services ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="#" onclick="showSection('Syllabus'); return false;">Syllabus</a></li>
+            <li><a href="#" onclick="showSection('qp'); return false;">Soved Question answer</a></li>
+            <li><a href="#" onclick="showSection('PYQ'); return false;">PYQs</a></li>
+            <li><a href="#" onclick="showSection('FM'); return false;">Formula Sheet</a></li>
+          </ul>
+        </li>
+         <li><a href="#" onclick="showSection('CareerDeskhub'); return false;">CareerDesk</a></li>
+        <li><a href="#" onclick="showSection('contact'); return false;">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!--NOTIFICATION  Sections -->
+  <section id="home" class="section">
+      <div class="home-content">
+        <div class="home-text">
+          <h1><br>Welcome to GyanHub</h1>
+          <p>Your ultimate destination for learning, development, and growth. Discover our range of services and let us help you reach your goals.
+       
+</p>
+          <a href="#" class="cta-btn" onclick="showSection('services'); return false;">Explore Services</a>
+        </div>
+       <video src="/gyananimater.mp4" class="logo-video" autoplay muted loop></video>
+
+       </div>
+      <div class="notifications-header">
+    <h2>📢 Latest  Notifications For Aspirants</h2>
+    <p>Stay updated with important notification for JEE, NEET, CUET & more <div style="text-align: center; margin-top: 30px;">
+  <a href="#" class="ctb-btk" onclick="showSection('CareerDeskhub'); return false;">View</a>
+</div></p>
+  </div>
+
+  <div class="notifications-grid">
+    <!-- JEE -->
+    <div class="notification-card">
+      <div class="icon-box jee">👨🏻‍💻</div>
+      <h3>JEE Main & Advance</h3>
+      <p>
+       Here you all will get all information about main and advance and link easily
+        <a href="jee.html"  target="_blank">view</a>.
+      </p>
+    </div>
+
+    <!-- NEET -->
+    <div class="notification-card">
+      <div class="icon-box neet">🩺</div>
+      <h3>NEET UG </h3>
+      <p>
+        Admission to MBBS, BDS, BAMS, BHMS, and other undergraduate medical courses in government and private institutions across India.
+        <a href="neet.html"  target="_blank">View</a>.
+      </p>
+    </div>
+
+    <!-- CUET -->
+    <div class="notification-card">
+      <div class="icon-box cuet">📘</div>
+      <h3>CUET</h3>
+      <p>
+        General test + domain subjects for details.
+        <a href="cuet.html" target="_blank">View</a>
+     
+      </p>
+    </div>
+  </div>
+
+  </section>
+
+
+
+
+       <!-- About -->
+
+    <section id="about" class="section">
+    <h2>About GyanHub</h2>
+    <p style="text-align: center; font-size: 20px; color: #666;">
+      Empowering students with reliable academic resources
+    </p>
+
+    <p>
+      GyanHub is an innovative platform built with students in mind. We aim to provide everything needed to succeed — all in one place.
+    </p>
+
+    <ul>
+      <li><i class='bx bxs-book-alt'></i> Latest and Updated Syllabus</li>
+      <li><i class='bx bx-question-mark'></i> Previous Year Question Papers (PYQs)</li>
+      <li><i class='bx bx-calculator'></i>Formula Sheets</li>
+      <li><i class='bx bx-pen'></i> Solved Questions with Easy Explanations</li>
+    </ul>
+
+    <blockquote style="text-align: center; font-style: italic; color: #555; margin-top: 30px;">
+      “Education is the passport to the future, for tomorrow belongs to those who prepare for it today.” — Malcolm X
+    </blockquote>
+
+    <div class="developer-box">
+      <img src="about2.png" alt="Developer Photo" class="developer-photo" />
+      <div class="developer-text">
+        <h3>Meet the Developer & Founder</h3>
+        <p>Hi! I'm Nitesh Das a passionate student currently pursuing Engineering. My goal is to make education accessible and organized for every student.</p>
+        <div class="social-links">
+          <a href="https://github.com/Nitesh-567/" target="_blank"><i class='bx bxl-github'></i></a>
+              <a href="https://www.linkedin.com/in/nitesh-kumar-b4b300334/" target="_blank"><i class='bx bxl-linkedin-square'></i></a>
+              <a href="https://www.instagram.com/nitesh5_67/" target="_blank"><i class='bx bxl-instagram'></i></a>
+              <a href="https://aboutnitesh.vercel.app/" target="_blank"><i class='bx bx-globe'></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  
+          <!-- SERVICES SECTIONNNNNN -->
+     
+    <section id="services" class="section">
+
+  <!-- Syllabus -->
+  <div class="main-box">
+    <div class="main-info">
+      <img src="Syllabus.jpg" alt="Syllabus Image" class="main-photo" />
+      <div class="main-text">
+        <h3>📘 Syllabus</h3>
+        <p>Get the latest and most updated syllabus organized by semester and subject.</p>       
+           <a href="#" class="cta-btk" onclick="showSection('Syllabus'); return false;">View</a></li>
+      </div>
+    </div>
+  </div>
+
+  <!--SERVICE  Solved Questions -->
+  <div class="main-box">
+    <div class="main-info">
+      <img src="qp.jpg" alt="Solved Questions" class="main-photo" />
+      <div class="main-text">
+        <h3>📝 Solved Questions</h3>
+        <p>Access solved question papers with step-by-step explanations for better understanding.</p>
+                <a href="#" class="cta-btk" onclick="showSection('qp'); return false;">View</a></li>
+          </div>
+    </div>
+  </div>
+
+  <!-- SERVICE PYQs -->
+  <div class="main-box">
+    <div class="main-info">
+      <img src="pyq.jpg" alt="Previous Year Questions" class="main-photo" />
+      <div class="main-text">
+        <h3>📄 PYQs</h3>
+        <p>Practice with real previous year questions to improve your preparation.</p>
+        <a href="#" class="cta-btk" onclick="showSection('PYQ'); return false;">View</a></li>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- SERVICE Formula Sheet -->
+  <div class="main-box">
+    <div class="main-info">
+      <img src="FM.jpg" alt="Formula Sheet" class="main-photo" />
+      <div class="main-text">
+        <h3>📐 Formula Sheet</h3>
+        <p>Download handy formula sheets for quick revision and reference during your studies.</p>
+        <a href="#"  class="cta-btk" onclick="showSection('FM'); return false;">View</a></li>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+    <!-- SYLLABUS SECTION-->
+
+    <section id="Syllabus" class="section">
+  <!-- Class, Board & Subject Selection -->
+  <div class="main-box">
+    <div class="main-info">
+      <!-- 📸 Image -->
+      <img src="Syllabus.jpg" alt="Class and Board Selection" class="main-photo" />
+      <!-- 📝 Text & Form -->
+      <div class="main-text">
+        <h3>📚 Choose Class, Board & Subject</h3>
+        <p>To find your Syllabus</p>
+        <form id="syllabusForm" class="dropdown-form">
+          <!-- Class -->
+          <label for="class">Class:</label>
+          <select name="class" id="class" required>
+            <option value="" disabled selected>Select Class</option>
+            <option value="9">Class 9</option>
+            <option value="10">Class 10</option>
+            <option value="11">Class 11</option>
+            <option value="12">Class 12</option>
+          </select>
+            <!-- Board -->
+          <label for="board">Board:</label>
+          <select name="board" id="board" required>
+            <option value="" disabled selected>Select Board</option>
+            <option value="cbse">CBSE</option>
+            <option value="icse">ICSE</option>
+          </select>
+          <!-- Subject -->
+          <label for="subject">Subject:</label>
+          <select name="subject" id="subject" required>
+            <option value="" disabled selected>Select Subject</option>
+            <option value="maths">Mathematics</option>
+            <option value="science">Science</option>
+            <option value="english">English</option>
+            <option value="sst">Social Studies</option>
+            <option value="physics">Physics</option>
+            <option value="chemistry">Chemistry</option>
+            <option value="biology">Biology</option>
+            <option value="computer">Computer Science</option>
+          </select>
+          <div class="button-wrapper">
+            <button type="submit" class="view-btn">Go</button>
+          </div>
+        </form>
+
+        <!-- Result Div to show syllabus link -->
+        <div id="syllabusResult" style="margin-top:20px; font-weight:bold;"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+ <!-- Solved Questions -->
+
+<section id="qp" class="section">
+  <div class="main-box">
+    <div class="main-info">
+      <img src="qp.jpg" alt="Solved Questions" class="main-photo" />
+      <div class="main-text">
+        <h3>📝 Solved Questions</h3>
+        <p>Access solved question papers with step-by-step explanations for better understanding.</p>
+             <form id="solvedForm" class="dropdown-form">
+            <label for="class-solved">Class</label>
+              <select id="class-solved" required>
+                <option value="">Select Class</option>
+                    <option value="9">9</option>
+                         <option value="10">10</option>
+                         <option value="11">11</option>
+                         <option value="12">12</option>
+                       </select>
+                      <label for="subject-solved">Subject</label>
+                      <select id="subject-solved" required disabled>
+                      <option value="">Select Subject</option>
+                    </select>
+                  <button type="submit" class="view-btn">View</button>
+                 </form>
+               <div id="solvedResult" style="margin-top: 15px; font-weight: bold;"></div>
+              </div>
+              </div>
+            </div>
+          </section>
+
+
+
+
+
+
+       <!-- PYQ    -->
+
+   <section id="PYQ" class="section">
+  <div class="main-box">
+    <div class="main-info">
+      <!-- ✅ Image for PYQ -->
+      <img src="pyq.jpg" alt="Previous Year Questions" class="main-photo" />
+      <div class="main-text">
+        <h3>📄 PYQs</h3>
+        <p>Practice with real previous year questions to improve your preparation.</p>
+        <form id="pyqForm" class="dropdown-form">
+          <label for="class-pyq">Class</label>
+          <select id="class-pyq" class="class-dropdown" required>
+            <option value="">Select Class</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+          </select>
+          <label for="subject-pyq">Subject</label>
+          <select id="subject-pyq" required disabled>
+            <option value="">Select Subject</option>
+          </select>
+          <button type="submit" class="view-btn">View</button>
+        </form>
+        <div id="pyqResult" style="margin-top: 15px; font-weight: bold;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+        <!-- FORMULA SHEET-->
+
+    <section id="FM" class="section">
+  <div class="main-box">
+    <div class="main-info">
+ <!--  Image for Formula Sheet -->
+      <img src="FM.jpg" alt="Formula Sheet" class="main-photo" />
+        <div class="main-text">
+        <h3>📐 Formula Sheet</h3>
+        <p>Download handy formula sheets for quick revision and reference during your studies.</p>
+        <!-- FORMULA Dropdown Form -->
+       <form id="formulaForm" class="dropdown-form">
+          <label for="class-fm">Class</label>
+          <select id="class-fm" class="class-dropdown">
+            <option value="">Select Class</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+          </select>
+          <label for="subject-fm">Subject</label>
+          <select id="subject-fm" class="subject-dropdown" disabled>
+            <option value="">Select Subject</option>
+          </select>
+        </div>
+          <button type="submit" class="view-btn">View</button>
+        </form>
+        <div id="formulaResult" style="margin-top: 15px; font-weight: bold;"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+        <!-- Contact section -->
+
+      <section id="contact" class="section contact-section">
+    <h2 class="mt">Contact Me</h2>
+    <p>Feel free to reach out if any queries</p>
+    <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+  <input type="hidden" name="access_key" value="170d9238-e13d-41d8-b556-01a1e0a0fdce">
+  <label for="name">Name</label><br>
+  <input type="text" id="name" name="Name" placeholder="Your full name" required><br>
+
+  <label for="email">Email</label><br>
+  <input type="email" id="email" name="Email" placeholder="Your email address" required><br>
+
+  <label for="message">Message</label><br>
+  <textarea id="message" name="Message" rows="5" placeholder="Write your message here..." required></textarea><br>
+
+  <button type="submit">Send Message</button>
+</form>
+   </section>
+    </section>
+  </div>
+
+
+
+     <!---CareerDeskhub-->
+   <section id="CareerDeskhub" class="section">
+  <h2 style="text-align: center; color: #800000;">🎯 CareerDesk – Latest Opportunities</h2>
+  <p style="text-align:center; margin-bottom: 30px; color: #333;">All-in-One Updates for Jobs, Admit Cards & Results</p>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="tab-button active" data-filter="job">Jobs</button>
+    <button class="tab-button" data-filter="admit">Admit Cards</button>
+    <button class="tab-button" data-filter="result">Results</button>
+  </div>
+
+  <!-- Career Items Container -->
+  <div class="career-grid">
+
+    <!-- Job Items -->
+    <div class="career-card job">
+      <h3>📝 Latest Jobs</h3>
+    <ul id="latest-jobs" class="list">
+  <li><a href="post.html" target="_blank">Coast Guard Navik / Yantrik CGEPT 01/2026, 02/2026 Online Form</li>
+  <li><a href="bpscv.html" target="_blank">BPSC Motor Vehicle Inspector MVI Online Form 2025</a></li>
+  <li><a href="upesscbed.html" target="_blank">UPESSC Assistant Professor BEd Online Form 2025 Extended</a></li>
+  <li><a href="ssccgl.html" target="_blank">SSC Combined Graduate Level CGL Online Form 2025</a></li>
+  <li><a href="brs.html" target="_blank">Bihar BTSC Staff Nurse Online Form 2025 Extended</a></li>
+  <li><a href="ssct.html" target="_blank">SSC Combined Hindi Translators JHT Online Form 2025</a></li>
+  <li><a href="#" target="_blank">SSC Stenographer Grade C and D Online Form 2025</a></li>
+  <li><a href="#" target="_blank">Army School AWES TGT, PGT, PRT Online Form 2025</a></li>
+  <li><a href="#" target="_blank">Bihar Panchayati Raj Technical Assistant Online Form 2025</a></li>
+  <li><a href="#" target="_blank">UPSC ORA Operation Officer and Other Various Post Online Form 2025</a></li>
+  <li><a href="#" target="_blank">UPPSC Staff Nurse Unani Online Form 2025</a></li>
+  <li><a href="#" target="_blank">NTA CSIR UGC NET June 2025 Online Form</a></li>
+  <li><a href="#" target="_blank">Bihar BPSC District Statistical Officer DSO Online Form 2025</a></li>
+  <li><a href="#" target="_blank">SSC Selection Posts 13th Online Form 2025</a></li>
+  <li><a href="#" target="_blank">Indian Air Force AFCAT 02/2025 Online Form</a></li>
+  <li><a href="#" target="_blank">BPSC 71th Pre Online Form 2025</a></li>
+  <li><a href="#" target="_blank">Bihar Police Enforcement Sub Inspector SI Online Form 2025</a></li>
+  <li><a href="#" target="_blank">Haryana HSSC CET Group C Online Form 2025</a></li>
+  <li><a href="#" target="_blank">Haryana HTET Online Form 2025 Re Open</a></li>
+  <li><a href="#" target="_blank">UPSC CDS II Online Form 2025</a></li>
+  <li><a href="#" target="_blank">UPSC NDA II Online Form 2025</a></li>
+  <li><a href="#" target="_blank">Bihar SHS Medical Officer Online Form 2025</a></li>
+  <li><a href="#" target="_blank">Bihar BPSC Assistant Section Officer ASO Online Form 2025</a></li>
+  <li><a href="#" target="_blank">BSSC Laboratory Assistant Online Form 2025</a></li>
+  <li><a href="#" target="_blank">UPSSSC PET 2025 Online Form</a></li>
+</ul>
+    </div>
+
+    <!-- Admit Cards Items -->
+    <div class="career-card admit" style="display:none;">
+      <h3>🎟️ Admit Cards</h3>
+    <ul id="admit-cards" class="list">
+  <li><a href="#" target="_blank">NEET PG 2025 Choose Exam City</a></li>
+  <li><a href="#" target="_blank">Rajasthan PTET Admit Card 2025</a></li>
+  <li><a href="#" target="_blank">UP CPET 2025 Admit Card</a></li>
+  <li><a href="#" target="_blank">CSBC Bihar Police Constable Exam Date 2025</a></li>
+  <li><a href="#" target="_blank">MPESB ANMTST 2025 Admit Card</a></li>
+  <li><a href="#" target="_blank">Union Bank Assistant Manager Admit Card 2025</a></li>
+  <li><a href="#" target="_blank">Rajasthan Police Constable Exam Date 2025</a></li>
+  <li><a href="#" target="_blank">UPSESSB UP PGT 2022 Exam Postponed Notice</a></li>
+  <li><a href="#" target="_blank">RPSC RAS 2024 Mains Exam City / Admit Card</a></li>
+  <li><a href="#" target="_blank">UPSC IES / ISS Admit Card 2025</a></li>
+  <li><a href="#" target="_blank">MPESB ADDET 2025 Admit Card</a></li>
+  <li><a href="#" target="_blank">RSSB Live Stock Assistant / Account Assistant Exam City / Admit Card</a></li>
+  <li><a href="#" target="_blank">DUVASU Mathura PVT Admit Card 2025</a></li>
+  <li><a href="#" target="_blank">BSPHCL JEE GTO Admit Card 2025</a></li>
+  <li><a href="#" target="_blank">NEET PG 2025 New Exam Date</a></li>
+  <li><a href="#" target="_blank">Bihar ITICAT 2025 Admit Card</a></li>
+  <li><a href="#" target="_blank">RPF Sub Inspector SI PET/PMT Admit Card 2025</a></li>
+  <li><a href="#" target="_blank">NTA UGC NET June 2025 Subject Wise Exam Date</a></li>
+  <li><a href="#" target="_blank">UPSSSC Mukhya Sevika 2022 DV Letter</a></li>
+  <li><a href="#" target="_blank">UP GNM Entrance Test UPGET 2025 Admit Card</a></li>
+  <li><a href="#" target="_blank">BSSC Field Assistant Exam Date 2025</a></li>
+  <li><a href="#" target="_blank">Delhi DSSSB Warden PET Admit Card 2025</a></li>
+  <li><a href="#" target="_blank">RPF Sub Inspector SI PET / PMT Exam Date 2025</a></li>
+  <li><a href="#" target="_blank">IDBI Bank Junior Assistant Manager JAM Admit Card 2025</a></li>
+  <li><a href="#" target="_blank">Railway RRB NTPC Graduate Level Admit Card 2025</a></li>
+  <li><a href="#" target="_blank">UPSSSC Junior Assistant 2023 Mains Exam Fee</a></li>
+  <li><a href="#" target="_blank">UP Polytechnic JEECUP 2025 Admit Card</a></li>
+  <li><a href="#" target="_blank">NTA CUET UG 2025 Admit Card</a></li>
+</ul>
+    </div>
+
+    <!-- Results Items -->
+    <div class="career-card result" style="display:none;">
+      <h3>📢 Results</h3>
+     <ul id="results-list" class="list">
+  <li><a href="#" target="_blank">UPSC Civil Services IAS / IFS Pre Result 2025</a></li>
+  <li><a href="#" target="_blank">SBI Clerk Mains Result 2025</a></li>
+  <li><a href="#" target="_blank">Bihar CET BEd 2 Year Course Result 2025</a></li>
+  <li><a href="#" target="_blank">Jharkhand Board JAC Class 12th Arts Result 2025 Declared</a></li>
+  <li><a href="#" target="_blank">UPSC CDS II 2024 Marks</a></li>
+  <li><a href="#" target="_blank">RSSB Junior Instructor Result 2025</a></li>
+  <li><a href="#" target="_blank">OFSS Bihar Class 11th Admissions First Merit List 2025</a></li>
+  <li><a href="#" target="_blank">JEE Advanced 2025 Result Declared</a></li>
+  <li><a href="#" target="_blank">Bihar Board BSEB Class 10th Matric, Class 12th Inter Compartment Result 2025</a></li>
+  <li><a href="#" target="_blank">Jharkhand Board JAC Class 12th Science / Commerce Result 2025 Declared</a></li>
+  <li><a href="#" target="_blank">AFCAT 02/2024 Merit List</a></li>
+  <li><a href="#" target="_blank">Bihar Police BPSSC SI Prohibition Result 2025</a></li>
+  <li><a href="#" target="_blank">MPPKVVCL Various Post Result 2025</a></li>
+  <li><a href="#" target="_blank">UP CNET 2025 Result</a></li>
+  <li><a href="#" target="_blank">Rajasthan Board RBSE Class 10th Result 2025</a></li>
+  <li><a href="#" target="_blank">Jharkhand Board JAC Class 10th Matric Result 2025</a></li>
+  <li><a href="#" target="_blank">UPPSC Assistant Engineer AE 2024 Pre Result</a></li>
+  <li><a href="#" target="_blank">RBI Junior Engineer JE Civil / Electrical Result 2025</a></li>
+  <li><a href="#" target="_blank">UPSC CMS 2024 Reserve List</a></li>
+  <li><a href="#" target="_blank">NTA JIPMAT 2025 Result</a></li>
+  <li><a href="#" target="_blank">UP Madarsa Board Result 2025</a></li>
+  <li><a href="#" target="_blank">NTA JEEMAIN Session II Paper 2 Result 2025</a></li>
+  <li><a href="#" target="_blank">NTA AISSEE 2025 Result / Score Card</a></li>
+  <li><a href="#" target="_blank">Rajasthan Board RBSE Class 12th Result 2025</a></li>
+  <li><a href="#" target="_blank">Bihar Board BSEB Class 12th Inter Scrutiny Result 2025</a></li>
+  <li><a href="#" target="_blank">SBI PO Mains Result 2025</a></li>
+</ul>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+       <!-- TERMS AND CONDITION  -->
+  <section id="terms" class="section">
+  <h2 style="text-align:center; color:#007bff;">Terms & Conditions</h2>
+  <p>Welcome to GyanHub! By accessing this website, you agree to the following:</p>
+  <ul>
+    <h3>1. Use of Website</h3>
+  <p>You agree to use GyanHub only for lawful purposes and in a way that does not infringe the rights of others or restrict or inhibit their use of the website.</p>
+  
+  <h3>2. Intellectual Property</h3>
+  <p>All content on GyanHub, including text, images, graphics, and logos, are our property or licensed to us and are protected by copyright laws. You may not reproduce or distribute any content without permission.</p>
+  
+  <h3>3. Disclaimer</h3>
+  <p>The study materials, syllabus, question papers, and other resources are provided for educational purposes only. We do not guarantee the accuracy or completeness of the content and disclaim liability for any errors or omissions.</p>
+  
+  <h3>4. External Links</h3>
+  <p>GyanHub may contain links to external websites. We are not responsible for the content or practices of those sites.</p>
+  
+  <h3>5. Changes to Terms</h3>
+  <p>We reserve the right to update or modify these terms at any time without prior notice. Your continued use of the website constitutes acceptance of any changes.</p>
+  </ul>
+  <p>Contact us via the contact form for any legal or usage queries.</p>
+</section>
+
+
+
+             
+      <!-- PRIVACY SECTION -->
+
+<section id="privacy" class="section">
+  <h2>Privacy Policy</h2>
+  <p>At GyanHub, your privacy is a top priority. This policy outlines how we collect, use, and protect your information:</p>
+  <ul>
+    <li>We do not sell or share personal data with third parties.</li>
+    <li>All user-submitted data (like name, email) is encrypted and handled securely.</li>
+    <li>We use cookies to enhance your browsing experience, not to track personal behavior.</li>
+    <li>Information submitted through contact forms is used solely for communication purposes.</li>
+    <li>Users can contact us at any time to update or delete their personal information.</li>
+  </ul>
+</section>
+
+
+
+
+
+  <!-- Footer (Sticky) -->
+  <footer class="footer">
+    <div style="font-size: 24px; font-weight: bold;">GYANHUB</div>
+     <div class="social-links">
+          <a href="https://github.com/Nitesh-567/" target="_blank"><i class='bx bxl-github'></i></a>
+              <a href="https://x.com/GYAN__HUB/"target="_blank"><i class='bx bxl-twitter'></i></a>
+              <a href="https://www.instagram.com/gyan__hub_/" target="_blank"><i class='bx bxl-instagram'></i></a>
+              <a href="https://aboutnitesh.vercel.app/" target="_blank"><i class='bx bxs-contact'></i></a>
+        </div>
+    <div style="margin: 10px 0;">
+      <a href="#" onclick="showSection('terms'); return false;" style="text-decoration: none; color: #007bff;">Terms & Conditions</a>|
+     <a href="#" onclick="showSection('privacy'); return false;" style="text-decoration: none; color: #007bff;">Privacy Policy</a>
+    </div>
+    </div>
+
+
+    
+    <div style="font-size: 14px; color: #333;">
+      © 2025 GyanHub. All Rights Reserved.
+    </div>
+      
+  </footer>
+
+  <script src="script.js"></script>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></button>
+  <script src="script.js" defer></script>
+</body>
+</html>
